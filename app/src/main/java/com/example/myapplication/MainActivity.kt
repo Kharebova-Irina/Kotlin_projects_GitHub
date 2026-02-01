@@ -302,7 +302,7 @@ fun ResultsScreen(score: Int, onRestartClick: () -> Unit) {
         when (score) {
             3 -> Text("Отлично! 👍", fontSize = 24.sp, color = Color.DarkGray)
             2 -> Text("Хорошо! 🙂", fontSize = 24.sp, color = Color.DarkGray)
-            else -> Text("Попробуйте ещё раз 😊", fontSize = 24.sp, color = Color.Red)
+            else -> Text("Попробуйте ещё раз ", fontSize = 24.sp, color = Color.Red)
         }
 
         Spacer(modifier = Modifier.height(32.dp))
